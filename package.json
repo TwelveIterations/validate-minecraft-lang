@@ -38,7 +38,7 @@
   "license": "MIT",
   "dependencies": {
     "@actions/core": "^3.0.0",
-    "glob": "^14.0.6"
+    "glob": "^15.0.14"
   },
   "devDependencies": {
     "@eslint/compat": "^2.0.3",
